@@ -36,7 +36,7 @@ jobs:
               raise SystemExit('Release tag must be an immutable SemVer tag, e.g. v1.0.0')
           PY
           git merge-base --is-ancestor "$REVISION" origin/main
-      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: backend/go.mod
           cache: false
